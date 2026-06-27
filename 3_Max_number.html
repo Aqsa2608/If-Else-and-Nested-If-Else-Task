@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1>Max of 3 Numbers</h1>
+
+    <script>
+      let num1 = Number(prompt("Enter 1st Number : "));
+      let num2 = Number(prompt("Enter 2nd Number : "));
+      let num3 = Number(prompt("Enter 3rd Number : "));
+      let result;
+
+      if (num1 == "" || num2 == "" || num3 == "") {
+        result = "Invalid Input";
+      } else if (num1 == num2 && num2 == num3) {
+        result = "All Numbers are Equal";
+      } else if (num1 >= num2 && num1 >= num3) {
+        result = num1 + " is Greater";
+      } else if (num2 >= num1 && num2 >= num3) {
+        result = num2 + " is Greater";
+      } else {
+        result = num3 + " is Greater";
+      }
+      console.log(result);
+    </script>
+  </body>
+</html>

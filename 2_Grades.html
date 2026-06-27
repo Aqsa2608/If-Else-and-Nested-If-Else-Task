@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1>Grades</h1>
+
+    <script>
+      let marks = prompt("Enter Marks : ");
+
+      if (marks >= 1 && marks <= 100) {
+        if (marks >= 75) {
+          console.log("A+ Grade with Distinction");
+        } else if (marks >= 55) {
+          console.log("A Grade");
+        } else if (marks >= 45) {
+          console.log("B Grade");
+        } else if (marks >= 35) {
+          console.log("C Grade");
+        } else if (marks >= 30) {
+          console.log("Study Hard");
+        } else {
+          console.log("Fail");
+        }
+      } else {
+        console.log("Invalid Input");
+      }
+    </script>
+  </body>
+</html>
